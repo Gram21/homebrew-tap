@@ -1,14 +1,12 @@
-# SaiLoR Homebrew tap
+# Gram21 Homebrew tap
 
-Homebrew cask for [SaiLoR](https://github.com/Gram21/SaiLoR), a tool for systematic literature reviews.
+Homebrew casks by Gram21. It currently holds [SaiLoR](https://github.com/Gram21/SaiLoR), a tool for systematic literature reviews.
 
 ```sh
-brew tap gram21/sailor https://github.com/Gram21/SaiLoR-homebrew
-brew trust gram21/sailor
-brew install --cask sailor
+brew install --cask gram21/tap/sailor
 ```
 
-Without `brew trust`, install with the full name instead: `brew install --cask gram21/sailor/sailor`.
+This taps the repository and installs SaiLoR in one step. After that, `sailor` alone is enough for brew commands.
 
 SaiLoR updates itself from inside the app. `brew upgrade --cask --greedy sailor` also works.
 Uninstall with `brew uninstall --cask sailor`. `brew uninstall --zap --cask sailor` also removes the settings and `~/.sailor`.
